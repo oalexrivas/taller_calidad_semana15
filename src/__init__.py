@@ -1,0 +1,1 @@
+"""Paquete principal para el procesamiento y cálculo de métricas de ventas."""
